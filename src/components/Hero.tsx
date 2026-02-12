@@ -40,9 +40,9 @@ export function Hero() {
 
         {/* Subtitle */}
         <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
-          Explore my collection of applications currently in beta — built with
-          modern technologies and actively being developed. From test automation
-          tools to serverless platforms, all deployed on Cloudflare's global edge network.
+          A curated portfolio of beta applications—from eCommerce to
+          Job Portal - built with modern technologies and deployed
+          globally on Cloudflare's edge network.
         </p>
 
         {/* Scroll indicator */}

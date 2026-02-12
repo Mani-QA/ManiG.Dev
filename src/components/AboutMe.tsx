@@ -1,7 +1,7 @@
 import { Badge } from "@/components/ui/badge";
 import {
   Users,
-  Award,
+  Bot,
   Cloud,
   TestTube2,
 } from "lucide-react";
@@ -45,11 +45,13 @@ export function AboutMe() {
 
               {/* Bio */}
               <p className="mt-4 leading-relaxed text-muted-foreground">
-                Senior Engineering Manager leading cross-functional teams. I drive
-                software quality through Agile leadership and technical expertise
-                in automation (Playwright/API) and cloud infra (K8s/Docker).
-                Certified ISTQB & SAFe practitioner delivering excellence across
-                Banking & Aerospace.
+                Senior Engineering Manager leading cross-functional teams with
+                experience in compliance, banking, aerospace, ecommerce, and
+                computer vision domains. I manage software quality through agile
+                leadership and technical skill in code standards, AI-assisted
+                reviews, and automation using Playwright and APIs. I use AI to
+                build edge applications with React, Cloudflare Workers, D1, R2,
+                and Hono.
               </p>
 
               {/* Skills/Badges */}
@@ -73,14 +75,14 @@ export function AboutMe() {
                   className="gap-1.5 border border-border/50 bg-secondary/50 px-3 py-1.5 text-xs font-medium"
                 >
                   <Cloud className="h-3 w-3 text-primary/80" />
-                  K8s / Docker
+                  Cloudflare Edge
                 </Badge>
                 <Badge
                   variant="secondary"
                   className="gap-1.5 border border-border/50 bg-secondary/50 px-3 py-1.5 text-xs font-medium"
                 >
-                  <Award className="h-3 w-3 text-primary/80" />
-                  ISTQB & SAFe
+                  <Bot className="h-3 w-3 text-primary/80" />
+                  AI & Code Review
                 </Badge>
               </div>
             </div>
