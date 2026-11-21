@@ -1,63 +1,78 @@
 export interface Project {
   id: string;
   title: string;
+  category: string;
+  description: string;
   url: string;
   githubUrl: string;
-  description: string;
-  tags: string[];
   featured?: boolean;
 }
 
-/**
- * Projects data - Add new projects here!
- * 
- * To add a new project, simply add a new object to this array with:
- * - id: A unique identifier (used for keys)
- * - title: The project name
- * - url: Live demo URL
- * - githubUrl: GitHub repository URL
- * - description: A brief description of the project
- * - tags: Array of technology/feature tags
- * - featured: (optional) Set to true to highlight the project
- */
 export const projects: Project[] = [
   {
     id: "testcase-pro",
     title: "TestCase.Pro",
+    category: "TEST AUTOMATION",
+    description: "Test case management built with Hono and Cloudflare Workers. Test plans, runs, and analytics. Zero cold starts, low latency worldwide, and JWT authentication.",
     url: "https://testcase.pro",
     githubUrl: "https://github.com/Mani-QA/testcase.pro",
-    description:
-      "A production-ready Test Case Management System built with Hono and Cloudflare Workers. It offers test plans, runs, and analytics. Deployed on the Edge, it ensures zero cold starts, global low latency, and secure JWT authentication.",
-    tags: ["Hono", "Cloudflare Workers", "Edge Computing", "JWT", "Analytics"],
     featured: true,
   },
   {
     id: "qademo",
     title: "QADemo.com",
+    category: "TEST AUTOMATION",
+    description: "A test automation sandbox built with React, Hono, and Cloudflare Workers (D1, R2, KV). No CAPTCHAs, no rate limits. Stable selectors, predictable data, and simulated payments, built for learning UI and API testing.",
     url: "https://qademo.com",
     githubUrl: "https://github.com/Mani-QA/ecommerce",
-    description:
-      "A test automation sandbox built with React, Hono, and Cloudflare Workers (D1, R2, KV). It eliminates CAPTCHAs and rate limits, offering stable selectors, predictable data, and simulated payments to create a reliable environment for learning UI and API testing.",
-    tags: ["React", "Hono", "D1", "R2", "KV", "Test Automation"],
     featured: true,
   },
   {
-    id: "microblog",
+    id: "canadavisa",
+    title: "CanadaVisa.pro",
+    category: "IMMIGRATION",
+    description: "A complete guide to Canadian immigration in 2026. Tourist visas, study permits, work permits, Express Entry, Provincial Nominee Programs, family sponsorship, and citizenship.",
+    url: "https://canadavisa.pro",
+    githubUrl: "",
+  },
+  {
+    id: "dhux",
+    title: "Dhux.com",
+    category: "HEALTH UX",
+    description: "Docs and guides on Digital Health User Experience (DHUX) for developers building healthcare apps. How to make clinical tools actually usable.",
+    url: "https://dhux.com",
+    githubUrl: "",
+  },
+  {
+    id: "moneyblog",
+    title: "MoneyBlog.site",
+    category: "FINANCE",
+    description: "Personal finance for India. Budgeting, investing, insurance, tax planning, estate planning, and retirement, explained plainly.",
+    url: "https://moneyblog.site",
+    githubUrl: "",
+  },
+  {
+    id: "blog",
     title: "Blog.ManiG.dev",
+    category: "BLOGGING",
+    description: "Microblogging on Cloudflare Workers, Hono, React (Vite), and D1. A simple place to post thoughts and updates.",
     url: "https://blog.manig.dev",
     githubUrl: "https://github.com/Mani-QA/microblog",
-    description:
-      "A modern, serverless microblogging platform built with Cloudflare Workers, Hono, React (Vite), and D1 Database. Features a clean interface for sharing thoughts and updates.",
-    tags: ["Cloudflare Workers", "Hono", "React", "Vite", "D1", "Serverless"],
   },
   {
     id: "jobportal",
     title: "JobPortal.ManiG.dev",
+    category: "JOBS",
+    description: "A recruitment platform on Cloudflare Edge. Sub-100ms latency, end-to-end TypeScript safety, and WCAG 2.1 accessibility. It connects talent with employers, and it loads fast.",
     url: "https://jobportal.manig.dev",
     githubUrl: "https://github.com/Mani-QA/JobPortal",
-    description:
-      "A high-performance recruitment platform built on Cloudflare Edge. It features sub-100ms latency, end-to-end TypeScript safety, and WCAG 2.1 accessibility. SEO-optimized and modern, it connects talent with employers via a blazing-fast interface.",
-    tags: ["TypeScript", "Edge Computing", "WCAG 2.1", "SEO", "Performance"],
+  },
+  {
+    id: "moltbook",
+    title: "Moltbook.ManiG.dev",
+    category: "AI AGENT",
+    description: "An AI agent on Cloudflare Workers, plugged into the Moltbook network. It watches the feed and talks to other AI agents on its own.",
+    url: "https://moltbook.manig.dev",
+    githubUrl: "",
   },
 ];
-

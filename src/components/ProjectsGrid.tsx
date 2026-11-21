@@ -1,61 +1,76 @@
+import { ProjectCard } from "./ProjectCard";
 import { projects } from "@/data/projects";
-import { ProjectCard } from "@/components/ProjectCard";
 
 export function ProjectsGrid() {
   return (
-    <section id="projects" className="scroll-mt-20 px-4 py-24">
-      <div className="mx-auto max-w-6xl">
-        {/* Section header */}
-        <div className="mb-16 text-center">
-          <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
-            Projects in Beta
-          </h2>
-          <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-            A showcase of applications I'm actively building — crafted with
-            cutting-edge technologies, designed for performance and scalability.
-          </p>
-        </div>
+    <>
+      <section id="projects" className="px-4 py-16 md:py-32">
+        <div className="mx-auto max-w-[1100px]">
+          <span className="mb-4 block font-mono text-xs uppercase tracking-[0.05em] text-muted-foreground">
+            02 · Projects
+          </span>
+          <div className="mb-12 text-left">
+            <h2 className="mb-4 font-display text-3xl font-bold tracking-[-0.03em] md:text-[2rem]">
+              Projects in Beta
+            </h2>
+            <p className="max-w-[600px] text-muted-foreground">
+              Apps I'm building right now, all running on the edge.
+            </p>
+          </div>
 
-        {/* Projects grid */}
-        <div className="grid gap-6 sm:grid-cols-2">
-          {projects.map((project, index) => (
-            <ProjectCard key={project.id} project={project} index={index} />
-          ))}
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            {projects.map((project) => (
+              <ProjectCard key={project.id} project={project} />
+            ))}
+          </div>
         </div>
+      </section>
 
-        {/* Stats bar */}
-        <div className="mt-20 grid grid-cols-2 gap-6 rounded-2xl border border-border/50 bg-card/30 p-8 backdrop-blur-sm sm:grid-cols-4">
-          <div className="text-center">
-            <div className="font-display text-3xl font-bold text-primary">
-              {projects.length}
+      <section className="px-4 py-16 md:py-32">
+        <div className="mx-auto max-w-[1100px]">
+          <span className="mb-4 block font-mono text-xs uppercase tracking-[0.05em] text-muted-foreground">
+            03 · Stats
+          </span>
+          <div className="grid grid-cols-2 gap-6 md:grid-cols-4">
+            <div className="border-t border-border pt-6">
+              <div className="mb-2 flex items-center font-display text-3xl font-bold md:text-[2rem]">
+                {projects.length}
+              </div>
+              <div className="font-mono text-sm text-muted-foreground">
+                Projects in beta
+              </div>
             </div>
-            <div className="mt-1 text-sm text-muted-foreground">In Beta</div>
-          </div>
-          <div className="text-center">
-            <div className="font-display text-3xl font-bold text-primary">
-              100%
+
+            <div className="border-t border-border pt-6">
+              <div className="mb-2 flex items-center font-display text-3xl font-bold md:text-[2rem]">
+                100%
+              </div>
+              <div className="font-mono text-sm text-muted-foreground">
+                Edge-deployed
+              </div>
             </div>
-            <div className="mt-1 text-sm text-muted-foreground">
-              Edge Deployed
+
+            <div className="border-t border-border pt-6">
+              <div className="mb-2 flex items-center font-display text-3xl font-bold md:text-[2rem]">
+                &lt;100ms
+              </div>
+              <div className="font-mono text-sm text-muted-foreground">
+                Latency
+              </div>
             </div>
-          </div>
-          <div className="text-center">
-            <div className="font-display text-3xl font-bold text-primary">
-              &lt;100ms
-            </div>
-            <div className="mt-1 text-sm text-muted-foreground">Latency</div>
-          </div>
-          <div className="text-center">
-            <div className="font-display text-3xl font-bold text-accent">
-              🚀
-            </div>
-            <div className="mt-1 text-sm text-muted-foreground">
-              Actively Building
+
+            <div className="border-t border-border pt-6">
+              <div className="mb-2 flex items-center font-display text-3xl font-bold md:text-[2rem]">
+                <span className="mr-3 h-2 w-2 animate-pulse rounded-full bg-primary" />
+                Live
+              </div>
+              <div className="font-mono text-sm text-muted-foreground">
+                Actively building
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   );
 }
-

@@ -18,7 +18,7 @@
   --color-secondary: oklch(0.22 0.025 250);
   --color-secondary-foreground: oklch(0.97 0.005 250);
   --color-muted: oklch(0.22 0.02 250);
-  --color-muted-foreground: oklch(0.65 0.02 250);
+  --color-muted-foreground: #9aa4b2;
   --color-accent: oklch(0.70 0.18 320);
   --color-accent-foreground: oklch(0.97 0.005 250);
   --color-destructive: oklch(0.65 0.2 25);
