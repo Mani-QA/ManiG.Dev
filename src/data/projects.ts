@@ -55,7 +55,7 @@ export const projects: Project[] = [
     id: "blog",
     title: "Blog.ManiG.dev",
     category: "BLOGGING",
-    description: "Microblogging on Cloudflare Workers, Hono, React (Vite), and D1. A simple place to post thoughts and updates.",
+    description: "A tech blog about AI agents, bots, AI infrastructure, and AI orchestration and swarms. Built with Cloudflare Workers, Hono, React (Vite), and D1.",
     url: "https://blog.manig.dev",
     githubUrl: "https://github.com/Mani-QA/microblog",
   },
