@@ -7,7 +7,7 @@ export function ProjectsGrid() {
       <section id="projects" className="px-4 py-16 md:py-32">
         <div className="mx-auto max-w-[1100px]">
           <span className="mb-4 block font-mono text-xs uppercase tracking-[0.05em] text-muted-foreground">
-            02 · Projects
+            03 · Projects
           </span>
           <div className="mb-12 text-left">
             <h2 className="mb-4 font-display text-3xl font-bold tracking-[-0.03em] md:text-[2rem]">
@@ -31,7 +31,7 @@ export function ProjectsGrid() {
       <section className="px-4 py-16 md:py-32">
         <div className="mx-auto max-w-[1100px]">
           <span className="mb-4 block font-mono text-xs uppercase tracking-[0.05em] text-muted-foreground">
-            03 · Stats
+            04 · Stats
           </span>
           <div className="grid grid-cols-2 gap-6 md:grid-cols-4">
             <div className="border-t border-border pt-6">

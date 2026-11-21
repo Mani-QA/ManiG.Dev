@@ -1,6 +1,7 @@
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { AboutMe } from "@/components/AboutMe";
+import { Contributions } from "@/components/Contributions";
 import { ProjectsGrid } from "@/components/ProjectsGrid";
 import { Footer } from "@/components/Footer";
 
@@ -11,6 +12,7 @@ function App() {
       <main>
         <Hero />
         <AboutMe />
+        <Contributions />
         <ProjectsGrid />
       </main>
       <Footer />
