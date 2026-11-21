@@ -11,10 +11,12 @@ export function ProjectsGrid() {
           </span>
           <div className="mb-12 text-left">
             <h2 className="mb-4 font-display text-3xl font-bold tracking-[-0.03em] md:text-[2rem]">
-              Projects in Beta
+              Projects
             </h2>
             <p className="max-w-[600px] text-muted-foreground">
-              Apps I'm building right now, all running on the edge.
+              A portfolio of websites I built and maintain. My blogs cover the
+              things I'm passionate about: tech, personal finance, and
+              immigration.
             </p>
           </div>
 
@@ -37,7 +39,7 @@ export function ProjectsGrid() {
                 {projects.length}
               </div>
               <div className="font-mono text-sm text-muted-foreground">
-                Projects in beta
+                Websites
               </div>
             </div>
 

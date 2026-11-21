@@ -16,7 +16,7 @@ export function Hero() {
 
         {/* Subtitle */}
         <p className="mb-8 max-w-[600px] text-[1.125rem] leading-relaxed text-muted-foreground">
-          Beta apps I build and run on Cloudflare's edge network. Test automation, serverless platforms, and a few things in between.
+          Apps I build and run on Cloudflare's edge network. Test automation, serverless platforms, and a few things in between.
         </p>
 
         {/* Status Line */}
