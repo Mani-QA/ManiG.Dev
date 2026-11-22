@@ -4,7 +4,7 @@ import { projects } from "@/data/projects";
 export function ProjectsGrid() {
   return (
     <>
-      <section id="projects" className="px-4 py-10 md:py-16">
+      <section id="projects" className="px-4 py-4 md:py-8">
         <div className="mx-auto max-w-[1100px]">
           <div className="mb-12 text-left">
             <h2 className="mb-4 font-display text-3xl font-bold tracking-[-0.03em] md:text-[2rem]">
@@ -25,7 +25,7 @@ export function ProjectsGrid() {
         </div>
       </section>
 
-      <section className="px-4 py-10 md:py-16">
+      <section className="px-4 py-4 md:py-8">
         <div className="mx-auto max-w-[1100px]">
           <div className="grid grid-cols-2 gap-6 md:grid-cols-4">
             <div className="border-t border-border pt-6">

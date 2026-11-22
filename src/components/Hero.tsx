@@ -2,7 +2,7 @@ import { ArrowDown } from "lucide-react";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden px-4 py-14 md:py-20">
+    <section className="relative overflow-hidden px-4 pb-10 pt-20 md:pb-16 md:pt-24">
       {/* Animated background elements - subtle radial teal glow */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         <div className="absolute left-1/2 top-[-200px] h-[800px] w-full max-w-[1000px] -translate-x-1/2 rounded-[100%] bg-[radial-gradient(circle,rgba(45,212,191,0.05)_0%,rgba(11,14,20,0)_60%)]" />
@@ -12,7 +12,7 @@ export function Hero() {
         {/* Main heading */}
         <h1 className="mb-6 max-w-[800px] font-display text-[2rem] font-bold leading-[1.1] tracking-[-0.04em] text-foreground md:text-[4.5rem]">
           Building at the Edge
-          <span className="block text-primary">One Product at a Time!!</span>
+          <span className="block text-right text-primary">One Product at a Time!!</span>
         </h1>
 
         {/* Subtitle */}
