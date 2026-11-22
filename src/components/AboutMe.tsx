@@ -1,10 +1,7 @@
 export function AboutMe() {
   return (
-    <section id="about" className="px-4 py-16 md:py-32">
+    <section id="about" className="px-4 py-10 md:py-16">
       <div className="mx-auto max-w-[1100px]">
-        <span className="mb-4 block font-mono text-xs uppercase tracking-[0.05em] text-muted-foreground">
-          01 · About
-        </span>
         <div className="grid grid-cols-1 items-start gap-12 md:grid-cols-[300px_1fr]">
           {/* Profile Image */}
           <img

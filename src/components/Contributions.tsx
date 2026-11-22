@@ -73,11 +73,8 @@ export function Contributions() {
   };
 
   return (
-    <section id="contributions" className="px-4 py-16 md:py-32">
+    <section id="contributions" className="px-4 py-10 md:py-16">
       <div className="mx-auto max-w-[1100px]">
-        <span className="mb-4 block font-mono text-xs uppercase tracking-[0.05em] text-muted-foreground">
-          02 · Contributions
-        </span>
         <div className="mb-8 flex items-center justify-between">
           <h2 className="font-display text-3xl font-bold tracking-[-0.03em] md:text-[2rem]">
             <a
