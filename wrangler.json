@@ -2,9 +2,33 @@
   "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/schemas/config/wrangler.json",
   "name": "manig-dev",
   "main": "src/worker.ts",
-  "compatibility_date": "2024-12-01",
+  "compatibility_date": "2026-12-15",
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    }
+  },
   "assets": {
     "directory": "./dist",
-    "binding": "STATIC_ASSETS"
-  }
+    "binding": "STATIC_ASSETS",
+    "run_worker_first": ["/api/*", "/", "/index.html"]
+  },
+  "d1_databases": [
+    {
+      "binding": "MICROBLOG_DB",
+      "database_name": "blog-db",
+      "database_id": "51d64d29-a518-457a-95b1-fff58c072bed"
+    },
+    {
+      "binding": "MULTIBLOG_DB",
+      "database_name": "multi-tenant-blog-db",
+      "database_id": "3c8de329-07e4-46d0-99f2-898b9466ad2d"
+    }
+  ]
 }

@@ -21,7 +21,7 @@ export const projects: Project[] = [
     url: "https://testcase.pro",
     githubUrl: "https://github.com/Mani-QA/testcase.pro",
     featured: true,
-    image: "/projects/testcase-pro.png",
+    image: "/projects/testcase-pro.png?v=20261215",
     features: [
       "Test plans, runs, and analytics",
       "Zero cold starts and low latency worldwide",
@@ -38,7 +38,7 @@ export const projects: Project[] = [
     url: "https://qademo.com",
     githubUrl: "https://github.com/Mani-QA/ecommerce",
     featured: true,
-    image: "/projects/qademo.png",
+    image: "/projects/qademo.png?v=20261215",
     features: [
       "No CAPTCHAs and no rate limits",
       "Stable selectors and predictable data",
@@ -54,7 +54,7 @@ export const projects: Project[] = [
       "A complete guide to Canadian immigration in 2026. Tourist visas, study permits, work permits, Express Entry, Provincial Nominee Programs, family sponsorship, and citizenship.",
     url: "https://canadavisa.pro",
     githubUrl: "",
-    image: "/projects/canadavisa.png",
+    image: "/projects/canadavisa.png?v=20261215",
     features: [
       "Tourist visas, study permits, and work permits",
       "Express Entry and Provincial Nominee Programs",
@@ -70,7 +70,7 @@ export const projects: Project[] = [
       "Docs and guides on Digital Health User Experience (DHUX) for developers building healthcare apps. How to make clinical tools actually usable.",
     url: "https://dhux.com",
     githubUrl: "",
-    image: "/projects/dhux.png",
+    image: "/projects/dhux.png?v=20261215",
     features: [
       "Docs and guides on Digital Health User Experience",
       "Written for developers building healthcare apps",
@@ -86,7 +86,7 @@ export const projects: Project[] = [
       "Personal finance for India. Budgeting, investing, insurance, tax planning, estate planning, and retirement, explained plainly.",
     url: "https://moneyblog.site",
     githubUrl: "",
-    image: "/projects/moneyblog.png",
+    image: "/projects/moneyblog.png?v=20261215",
     features: [
       "Budgeting, investing, and insurance",
       "Tax planning, estate planning, and retirement",
@@ -102,7 +102,7 @@ export const projects: Project[] = [
       "A tech blog about AI agents, bots, AI infrastructure, and AI orchestration and swarms. Built with Cloudflare Workers, Hono, React (Vite), and D1.",
     url: "https://blog.manig.dev",
     githubUrl: "https://github.com/Mani-QA/microblog",
-    image: "/projects/blog.png",
+    image: "/projects/blog.png?v=20261215",
     features: [
       "Coverage of AI agents and bots",
       "AI infrastructure, orchestration, and swarms",
@@ -118,7 +118,7 @@ export const projects: Project[] = [
       "A recruitment platform on Cloudflare Edge. Sub-100ms latency, end-to-end TypeScript safety, and WCAG 2.1 accessibility. It connects talent with employers, and it loads fast.",
     url: "https://jobportal.manig.dev",
     githubUrl: "https://github.com/Mani-QA/JobPortal",
-    image: "/projects/jobportal.png",
+    image: "/projects/jobportal.png?v=20261215",
     features: [
       "Connects talent with employers",
       "Sub-100ms latency on Cloudflare Edge",
@@ -135,7 +135,7 @@ export const projects: Project[] = [
       "An AI agent on Cloudflare Workers, plugged into the Moltbook network. It watches the feed and talks to other AI agents on its own.",
     url: "https://moltbook.manig.dev",
     githubUrl: "",
-    image: "/projects/moltbook.png",
+    image: "/projects/moltbook.png?v=20261215",
     features: [
       "AI agent running on Cloudflare Workers",
       "Plugged into the Moltbook network",

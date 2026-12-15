@@ -3,6 +3,7 @@ import { Hero } from "@/components/Hero";
 import { AboutMe } from "@/components/AboutMe";
 import { Contributions } from "@/components/Contributions";
 import { ProjectsGrid } from "@/components/ProjectsGrid";
+import { LatestBlogPosts } from "@/components/LatestBlogPosts";
 import { Footer } from "@/components/Footer";
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
         <AboutMe />
         <Contributions />
         <ProjectsGrid />
+        <LatestBlogPosts />
       </main>
       <Footer />
     </div>
